@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Giới thiệu Phong</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+    body{margin:0;padding:1.5rem;line-height:1.5;background:#f7f7fa;color:#111;}
+    header, main, footer{display:block;}
+    header{background:linear-gradient(90deg,#2563eb,#9333ea);color:#fff;padding:1.25rem;border-radius:12px;}
+    header h1{margin:0;font-size:1.8rem;letter-spacing:0.2px;}
+    nav{margin-top:.5rem;font-size:.95rem;}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-right:1rem;}
+    .container{max-width:1000px;margin:1rem auto;}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0;}
+    figure{margin:0;background:#fff;border-radius:8px;padding:.5rem;box-shadow:0 6px 18px rgba(16,24,40,0.06);}
+    figure img{display:block;width:100%;height:auto;border-radius:6px;}
+    ul{padding-left:1.25rem}
+    footer{margin-top:1.5rem;font-size:.9rem;color:#444;}
+    .card{background:#fff;border-radius:10px;padding:1rem;box-shadow:0 6px 18px rgba(16,24,40,0.04);}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Xin chào, tôi là Phong ✨</h1>
+      <nav>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#so-thich">Sở thích</a>
+        <a href="#bo-suu-tap">Ảnh</a>
+      </nav>
+    </header>
+
+    <main>
+      <article id="gioi-thieu" class="card" aria-labelledby="intro-title" style="margin-top:1rem;">
+        <h2 id="intro-title">Về tôi</h2>
+        <p>Tôi là Phong, thích sự hào nhoáng và năng lượng tích cực. Tôi luôn muốn tìm kiếm những điều mới mẻ, đặc biệt là trong lĩnh vực công nghệ, du lịch và phong cách sống hiện đại.</p>
+      </article>
+
+      <section id="so-thich" class="card" style="margin-top:1rem;">
+        <h2>Sở thích của tôi</h2>
+        <ul>
+          <li>Du lịch và khám phá những địa điểm mới</li>
+          <li>Nhiếp ảnh và chỉnh sửa hình ảnh</li>
+          <li>Âm nhạc điện tử và thời trang đường phố</li>
+        </ul>
+      </section>
+
+      <section id="bo-suu-tap" style="margin-top:1rem;">
+        <h2>Bộ sưu tập ảnh gần đây</h2>
+        <p>Dưới đây là một vài hình ảnh tôi yêu thích:</p>
+
+        <div class="gallery" role="list">
+          <!-- Ảnh từ Unsplash như trước -->
+          <figure role="listitem">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Hoàng hôn trên biển" />
+            <figcaption>Hoàng hôn trên biển</figcaption>
+          </figure>
+
+          <figure role="listitem">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Thành phố ban đêm" />
+            <figcaption>Thành phố về đêm</figcaption>
+          </figure>
+
+          <figure role="listitem">
+            <img src="https://images.unsplash.com/photo-1531177071272-81204a31c1d4" alt="Đường phố phong cách" />
+            <figcaption>Đường phố hiện đại</figcaption>
+          </figure>
+
+          <!-- Thêm 3 ảnh phong cảnh từ Pinterest -->
+          <figure role="listitem">
+            <img src="https://www.pinterest.com/pin/770467448727831741/" alt="Phong cảnh núi rừng Pinterest" />
+            <figcaption>Phong cảnh núi rừng</figcaption>
+          </figure>
+
+          <figure role="listitem">
+            <img src="https://www.pinterest.com/pin/50-free-beautiful-nature-wallpapers-for-iphone-that-youll-love--679269556301768256/" alt="Phong cảnh thiên nhiên Pinterest" />
+            <figcaption>Phong cảnh thiên nhiên</figcaption>
+          </figure>
+
+          <figure role="listitem">
+            <img src="https://www.pinterest.com/pin/460493130644032606/" alt="Phong cảnh hồ Pinterest" />
+            <figcaption>Phong cảnh hồ nước</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="tham-khao" class="card" style="margin-top:1rem;">
+        <h2>Tham khảo thêm</h2>
+        <p>Nếu bạn cũng thích học hỏi về thiết kế web và sáng tạo, hãy ghé thăm:</p>
+        <p><a href="https://developer.mozilla.org/vi/" target="_blank" rel="noopener noreferrer">MDN Web Docs (Tiếng Việt)</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> PhongJK</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
